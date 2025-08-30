@@ -1,0 +1,20 @@
+{
+  "keep": {
+    "days": true,
+    "amount": 31
+  },
+  "auditLog": "contract_logs\\.f88c083d3723c130610857d34ac14425ca8ceabe-audit.json",
+  "files": [
+    {
+      "date": 1729747678921,
+      "name": "contract_logs\\common-error.log.2024-10-24",
+      "hash": "a4cc9333babd1dd7095a810b0ce5fcd6"
+    },
+    {
+      "date": 1729819252147,
+      "name": "contract_logs\\common-error.log.2024-10-25",
+      "hash": "9b9f596a572ae1e64d6357b9c77eb2c8"
+    }
+  ],
+  "hashType": "md5"
+}
